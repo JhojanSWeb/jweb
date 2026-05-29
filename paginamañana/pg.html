@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Servicios - JWeb</title>
+
+<!-- FUENTES -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+
+/* GENERAL */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Roboto',sans-serif;
+    background:#F4F6F8;
+    overflow-x:hidden;
+}
+
+/* HEADER */
+header{
+    width:100%;
+    padding:20px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    top:0;
+    z-index:1000;
+    background:rgba(0,0,0,0.2);
+    backdrop-filter:blur(10px);
+}
+
+.logo-header{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    color:white;
+    font-family:'Poppins',sans-serif;
+}
+
+.logo-header img{
+    width:65px;
+}
+
+nav{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00F5D4;
+}
+
+/* HERO */
+.hero{
+    min-height:70vh;
+    background:linear-gradient(135deg,#001F5B,#0077B6);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:140px 40px 80px;
+    color:white;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero h2{
+    font-size:4rem;
+    margin-bottom:20px;
+    font-family:'Poppins',sans-serif;
+}
+
+.hero p{
+    font-size:1.2rem;
+    line-height:1.7;
+}
+
+/* SERVICIOS */
+.services{
+    padding:100px 60px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:35px;
+}
+
+/* CARD */
+.card{
+    background:white;
+    border-radius:25px;
+    padding:40px 30px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:120px;
+    margin-bottom:20px;
+}
+
+.card .icon{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.card h3{
+    font-size:2rem;
+    margin-bottom:15px;
+    color:#001F5B;
+}
+
+.card p{
+    color:#555;
+    line-height:1.6;
+    margin-bottom:20px;
+}
+
+/* BOTON */
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    border-radius:12px;
+    background:#0057FF;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#00B4D8;
+    transform:translateY(-3px);
+}
+
+/* SECCION EXTRA */
+.extra{
+    background:white;
+    padding:100px 60px;
+}
+
+.extra-container{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.extra img{
+    width:100%;
+    max-width:400px;
+    animation:float 4s ease-in-out infinite;
+}
+
+.extra-text h2{
+    font-size:3rem;
+    margin-bottom:20px;
+    color:#001F5B;
+}
+
+.extra-text p{
+    color:#555;
+    line-height:1.7;
+    font-size:1.1rem;
+}
+
+/* FOOTER */
+footer{
+    background:#001233;
+    color:white;
+    padding:35px;
+    text-align:center;
+}
+
+/* ANIMACION */
+@keyframes float{
+
+0%{
+    transform:translateY(0px);
+}
+
+50%{
+    transform:translateY(-12px);
+}
+
+100%{
+    transform:translateY(0px);
+}
+
+}
+
+/* RESPONSIVE */
+@media(max-width:950px){
+
+header{
+    padding:20px;
+    flex-direction:column;
+    gap:20px;
+}
+
+nav{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero h2{
+    font-size:3rem;
+}
+
+.extra-container{
+    grid-template-columns:1fr;
+    text-align:center;
+}
+
+.extra img{
+    margin:auto;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+<div class="logo-header">
+
+<img src="logo.png" alt="Logo JWeb">
+
+<h1>JWeb</h1>
+
+</div>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="pg.html">Servicios</a>
+    <a href="corporativo.html">Corporativo</a>
+    <a href="videojuego.html">Videojuegos</a>
+    <a href="tienda.html">Tienda</a>
+</nav>
+
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+<div class="hero-content">
+
+<h2>
+Nuestros Servicios 💻
+</h2>
+
+<p>
+Creamos soluciones digitales modernas,
+optimizadas y adaptadas a cada necesidad.
+Desde sitios corporativos hasta experiencias
+interactivas y tiendas online.
+</p>
+
+</div>
+
+</section>
+
+<!-- SERVICIOS -->
+<section class="services">
+
+<div class="grid">
+
+    <div class="card">
+
+        <img src="logo.png" alt="Logo">
+
+        <h3>Sitios Web</h3>
+
+        <p>
+            Diseño de páginas modernas,
+            rápidas y completamente responsive.
+        </p>
+
+        <a href="#" class="btn">
+            Explorar
+        </a>
+
+    </div>
+
+    <div class="card">
+
+        <div class="icon">🛒</div>
+
+        <h3>Tiendas Online</h3>
+
+        <p>
+            Plataformas e-commerce optimizadas
+            para impulsar tus ventas.
+        </p>
+
+        <a href="#" class="btn">
+            Ver más
+        </a>
+
+    </div>
+
+    <div class="card">
+
+        <div class="icon">🎮</div>
+
+        <h3>Experiencias Gamer</h3>
+
+        <p>
+            Páginas interactivas con animaciones,
+            efectos y easter eggs.
+        </p>
+
+        <a href="#" class="btn">
+            Descubrir
+        </a>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- EXTRA -->
+<section class="extra">
+
+<div class="extra-container">
+
+    <img src="logo.png" alt="Logo JWeb">
+
+    <div class="extra-text">
+
+        <h2>
+            Innovación Digital 🚀
+        </h2>
+
+        <p>
+            En JWeb combinamos creatividad,
+            diseño moderno y tecnología para
+            crear experiencias únicas que
+            destaquen tu marca en internet.
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+<p>
+© 2026 JWeb - Todos los derechos reservados
+</p>
+
+</footer>
+
+</body>
+</html>
